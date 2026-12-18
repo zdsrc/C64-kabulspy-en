@@ -1,61 +1,61 @@
-# Kabul Spy — Edição Estendida (Commodore 64)
+# Kabul Spy — English Extended Release for (Commodore 64) 
 
-![Kabul Spy — Edição Estendida](telas/capa.png)
+![Kabul Spy — Extended Edition](telas/capa.png)
 
-**Afeganistão, anos 1980.** O professor Paul Eisenstadt foi capturado pela KGB e está preso em algum lugar do país. Você é o agente encarregado de encontrá-lo e trazê-lo de volta.
+**Afghanistan, the 1980s.** Professor Paul Eisenstadt has been captured by the KGB and is being held somewhere in the country. You are the agent tasked with finding him and bringing him back.
 
-Tudo começa na porta de um pequeno aeroporto no Paquistão, com uma pistola e algum dinheiro no bolso. Até Cabul você vai cruzar cidades, desertos, florestas, cavernas e postos militares, falar com quem cruzar o seu caminho e encontrar o seu contato, Hisrin. Examine tudo: quase nada está ali por acaso.
+It all begins at the entrance to a small airport in Pakistan, with a pistol and some cash in your pocket. On your way to Kabul, you will traverse cities, deserts, forests, caves, and military checkpoints; interact with those you encounter; and meet your contact, Hisrin. Examine everything—hardly anything is there by chance.
 
-Versão de fã, feita do zero para o Commodore 64, da aventura gráfica de 1982 de Tim Wilson para o Apple II (Sirius Software).
+A fan-made version, built from the ground up for the Commodore 64, based on Tim Wilson’s 1982 graphic adventure for the Apple II (Sirius Software).
 
-- 115 locais, cada um com a sua tela em bitmap multicolorido
-- Todo o texto em português, com acentos, e um analisador de frases (PEGAR LAMPARINA, DAR DINHEIRO AO GUARDA)
-- Cenas e quebra-cabeças novos, 470 pontos e três finais
-- Música SID para cada região, vinhetas e efeitos sonoros
-- Carregador rápido nos disquetes 1541 e gravação da partida
-- C64 PAL e NTSC, sem expansões
+- 115 locations, each featuring its own multicolored bitmap screen
+- Full Portuguese-language text (including diacritics) and a command parser (e.g., "TAKE LANTERN," "GIVE MONEY TO GUARD")
+- New scenes and puzzles, a 470-point scoring system, and three possible endings
+- SID-based music for each region, musical interludes, and sound effects
+- Fast-loader for 1541 floppy disks and game-save functionality
+- Compatible with PAL and NTSC C64 systems; no hardware expansions required
+
+| | |
+|---|---|
+| ![Terminal](telas/03_sala_001_terminal.png) | ![Inferno Bar](telas/06_sala_025_bar_inferno.png) |
+| ![Church](telas/07_sala_031_igreja.png) | ![MiG](telas/09_sala_055_mig.png) |
+
+## Download
+
+Download `kabulspy-c64-1.2.2.zip` from **[Releases](../../releases/latest)** or from the game's page on **[itch.io](https://asapreta.itch.io/kabul-spy-commodore-64)**. The package includes:
+
+| File | Purpose |
+|---|---|
+| `discos/kabulspy.d81` | The entire game on a single disk: for emulators, 1581 drives, or SD2IEC |
+| `discos/kabulspy_lado1.d64` … `lado5.d64` | The game across 5 sides of 1541-format floppy disks, with a fast loader |
+| `discos/kabulspy_lado6.d64` | Save-game disk (for 1541-format floppy disks) |
+| `Manual.pdf`, `Etiquetas.pdf` | Game manual and labels for the floppy disks |
+
+## How to play
+
+**In VICE:** Drag and drop `kabulspy.d81` into the x64sc window (or go to File › Smart attach › Autostart). Use warp mode (Alt+W) during loading sequences. **Using 1541 floppy disks (VICE or a real C64):** Keep the accurate drive emulation enabled in VICE, load side 1 using:
+
+LOAD"*",8,1
+RUN
+
+When the game prompts you to "Insert disk N," switch to side N and press any key. For physical floppy disks: sides 1 and 2 are on the first disk, 3 and 4 on the second, and 5 and 6 (save files) on the third. Works with Epyx FastLoad.
+
+**SD2IEC or 1581:** Use `kabulspy-en.d81` (the fast loader used for .d64 files requires a real or emulated 1541 drive).
+
+After a mission, press **I** to view a summary of commands, or **J** to play. Use `SAVE` and `RESTORE` to save and load your progress; the RUN/STOP key toggles the sound on and off. Tested in VICE (PAL and NTSC; 1541, 1541-II, and Epyx FastLoad).
+
+**Stuck?** Type HELP in the game; it often provides a hint. If you’re still unable to progress, leave a comment on the [itch.io page](https://asapreta.itch.io/kabul-spy-commodore-64) asking for a hint—or the full solution, if you prefer.
+
+## Credits
+
+Art direction and script for the extended edition: asapreta. Screens generated using ChatGPT. Programming, music, and sound effects: Claude (Anthropic).
+Bitfire loader © Tobias Bindhammer (BSD-3); compression by dali/salvador (Emmanuel Marty, zlib); music routine from GoatTracker 2 (Lasse Öörni). Full license information available in [LICENCAS.txt](LICENCAS.txt). Kabul Spy © 1982 Sirius Software, Inc. (original game by Tim Wilson). This is an unofficial, non-profit fan version.
 
 | | |
 |---|---|
 | ![Terminal](telas/03_sala_001_terminal.png) | ![Bar Inferno](telas/06_sala_025_bar_inferno.png) |
 | ![Igreja](telas/07_sala_031_igreja.png) | ![MiG](telas/09_sala_055_mig.png) |
 
-## Download
-
-Baixe o `kabulspy-c64-1.2.2.zip` em **[Releases](../../releases/latest)** ou na página do jogo no **[itch.io](https://asapreta.itch.io/kabul-spy-commodore-64)**. O pacote traz:
-
-| Arquivo | Para quê |
-|---|---|
-| `discos/kabulspy.d81` | O jogo inteiro num disco só: emuladores, 1581, SD2IEC |
-| `discos/kabulspy_lado1.d64` … `lado5.d64` | O jogo em 5 lados de disquete 1541, com carregador rápido |
-| `discos/kabulspy_lado6.d64` | Disco de gravações (disquetes 1541) |
-| `Manual.pdf`, `Etiquetas.pdf` | Manual do jogo e etiquetas para os disquetes |
-
-## Como jogar
-
-**No VICE:** arraste `kabulspy.d81` para a janela do x64sc (ou File › Smart attach › Autostart). Use o modo warp (Alt+W) durante as cargas.
-
-**Com os disquetes 1541 (VICE ou C64 real):** deixe a emulação real do drive ligada no VICE, carregue o lado 1 com
-
-    LOAD"*",8,1
-    RUN
-
-e, quando o jogo pedir "Insira o disco N", troque para o lado N e aperte uma tecla. Em disquetes reais: lados 1 e 2 no primeiro disquete, 3 e 4 no segundo, 5 e 6 (gravações) no terceiro. Funciona com o Epyx FastLoad.
-
-**SD2IEC ou 1581:** use o `kabulspy.d81` (o carregador rápido dos .d64 precisa de um 1541 real ou emulado).
-
-Depois da missão, aperte **I** para ver o resumo dos comandos ou **J** para jogar. `SALVAR` e `RESTAURAR` gravam e recuperam a partida; RUN/STOP liga e desliga o som. Testado no VICE (PAL e NTSC, 1541, 1541-II e Epyx FastLoad).
-
-**Travou?** Digite AJUDA no jogo: em muitos lugares ele dá uma pista. Se ainda assim não sair do lugar, deixe um comentário na [página do itch.io](https://asapreta.itch.io/kabul-spy-commodore-64) pedindo a dica, ou a solução completa se preferir.
-
-## Créditos
-
-Direção de arte e roteiro da edição estendida: asapreta. Telas desenhadas com o ChatGPT. Programação, música e efeitos: Claude (Anthropic).
-Carregador Bitfire © Tobias Bindhammer (BSD-3); compressão dali/salvador (Emmanuel Marty, zlib); rotina de música do GoatTracker 2 (Lasse Öörni). Avisos completos em [LICENCAS.txt](LICENCAS.txt).
-
-Kabul Spy © 1982 Sirius Software, Inc. (jogo original de Tim Wilson). Esta é uma versão de fã, não oficial e sem fins lucrativos.
-
----
 
 ### English
 
