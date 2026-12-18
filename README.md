@@ -26,14 +26,12 @@ Download `kabulspy-c64-1.2.2.zip` from **[Releases](../../releases/latest)** or 
 
 | File | Purpose |
 |---|---|
-| `discos/kabulspy.d81` | The entire game on a single disk: for emulators, 1581 drives, or SD2IEC |
-| `discos/kabulspy_lado1.d64` … `lado5.d64` | The game across 5 sides of 1541-format floppy disks, with a fast loader |
-| `discos/kabulspy_lado6.d64` | Save-game disk (for 1541-format floppy disks) |
-| `Manual.pdf`, `Etiquetas.pdf` | Game manual and labels for the floppy disks |
+| `discos/kabulspy-en.d81` | The entire game on a single disk: for emulators, 1581 drives, or SD2IEC |
+
 
 ## How to play
 
-**In VICE:** Drag and drop `kabulspy.d81` into the x64sc window (or go to File › Smart attach › Autostart). Use warp mode (Alt+W) during loading sequences. **Using 1541 floppy disks (VICE or a real C64):** Keep the accurate drive emulation enabled in VICE, load side 1 using:
+**In VICE:** Drag and drop `kabulspy-en.d81` into the x64sc window (or go to File › Smart attach › Autostart). Use warp mode (Alt+W) during loading sequences. **Using 1541 floppy disks (VICE or a real C64):** Keep the accurate drive emulation enabled in VICE, load side 1 using:
 
 LOAD"*",8,1
 RUN
