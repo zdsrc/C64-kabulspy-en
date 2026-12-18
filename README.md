@@ -31,16 +31,16 @@ Download `kabulspy-c64-1.2.2.zip` from **[Releases](../../releases/latest)** or 
 
 ## How to play
 
-**In VICE:** Drag and drop `kabulspy-en.d81` into the x64sc window (or go to File › Smart attach › Autostart). Use warp mode (Alt+W) during loading sequences. **Using 1541 floppy disks (VICE or a real C64):** Keep the accurate drive emulation enabled in VICE, load side 1 using:
+**In VICE:** Drag and drop `kabulspy-en.d81` into the x64sc window (or go to File › Smart attach › Autostart). Use warp mode (Alt+W) during loading sequences. **Using 1581 floppy disks (VICE or a real C64):** Keep the accurate drive emulation enabled in VICE, load side 1 using:
 
 LOAD"*",8,1
 RUN
 
-When the game prompts you to "Insert disk N," switch to side N and press any key. For physical floppy disks: sides 1 and 2 are on the first disk, 3 and 4 on the second, and 5 and 6 (save files) on the third. Works with Epyx FastLoad.
+When the game prompts you to "Insert disk N," switch to side N and press any key.
 
 **SD2IEC or 1581:** Use `kabulspy-en.d81` (the fast loader used for .d64 files requires a real or emulated 1541 drive).
 
-After a mission, press **I** to view a summary of commands, or **J** to play. Use `SAVE` and `RESTORE` to save and load your progress; the RUN/STOP key toggles the sound on and off. Tested in VICE (PAL and NTSC; 1541, 1541-II, and Epyx FastLoad).
+After a mission, press **I** to view a summary of commands, or **P** to play. Use `SAVE` and `RESTORE` to save and load your progress; the RUN/STOP key toggles the sound on and off. Tested in VICE (PAL and NTSC; 1581, and Epyx FastLoad).
 
 **Stuck?** Type HELP in the game; it often provides a hint. If you’re still unable to progress, leave a comment on the [itch.io page](https://asapreta.itch.io/kabul-spy-commodore-64) asking for a hint—or the full solution, if you prefer.
 
