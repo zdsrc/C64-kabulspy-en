@@ -57,4 +57,4 @@ Bitfire loader © Tobias Bindhammer (BSD-3); compression by dali/salvador (Emman
 
 ### English
 
-A fan-made, from-scratch Commodore 64 version of Tim Wilson's 1982 Apple II graphic adventure *Kabul Spy*: 115 locations with new multicolor screens, new scenes and puzzles, three endings, SID music and a 1541 fast loader. **The game text is in Portuguese.** Download the ZIP from [Releases](../../releases/latest) or [itch.io](https://asapreta.itch.io/kabul-spy-commodore-64); in VICE, just drag `kabulspy.d81` onto the window. Non-profit fan project.
+A fan-made, from-scratch Commodore 64 version of Tim Wilson's 1982 Apple II graphic adventure *Kabul Spy*: 115 locations with new multicolor screens, new scenes and puzzles, three endings, SID music and a 1541 fast loader. **The game text is translated from Portuguese to English by AI.** Download the ZIP from [Releases](../../releases/latest) or [itch.io](https://asapreta.itch.io/kabul-spy-commodore-64); in VICE, just drag `kabulspy.d81` onto the window. Non-profit fan project.
